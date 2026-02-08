@@ -1,0 +1,62 @@
+{
+  "timestamp": "2026-02-08T03:24:13.631637+00:00",
+  "asset": "Bitcoin",
+  "symbol": "BTC",
+  "price_data": {
+    "price_usd": 69578.0,
+    "change_24h_pct": 1.23,
+    "volume_24h": 48200000000,
+    "market_cap": 1380000000000
+  },
+  "fear_greed_index": {
+    "value": 9,
+    "label": "Extreme Fear"
+  },
+  "headlines_count": 15,
+  "models": [
+    {
+      "model": "NewsLexicon",
+      "description": "Lexicon-based NLP sentiment on live crypto headlines",
+      "score": 58,
+      "details": {
+        "headlines_analysed": 15,
+        "bullish_tokens": 7,
+        "bearish_tokens": 5,
+        "total_tokens": 149
+      }
+    },
+    {
+      "model": "TechMomentum",
+      "description": "Technical price-action momentum sentiment (RSI + SMA + 24h change)",
+      "score": 41,
+      "details": {
+        "rsi": 31.49,
+        "sma7": 67782.29,
+        "sma30": 81147.87,
+        "sma_cross_score": 37.5,
+        "change_24h_pct": 1.23,
+        "momentum_score": 56.15
+      }
+    },
+    {
+      "model": "FearGreedComposite",
+      "description": "Crowd-sentiment proxy (Fear&Greed + Volume + Volatility + Trend)",
+      "score": 26,
+      "details": {
+        "fng_raw": 9,
+        "vol_mcap_ratio": 0.034928,
+        "vol_score": 35,
+        "7d_cv": 0.05788,
+        "volatility_score": 42,
+        "7d_trend_pct": -3.6111,
+        "trend_score": 32
+      }
+    }
+  ],
+  "consensus": {
+    "mean_score": 41.67,
+    "spread": 32,
+    "std_dev": 13.07,
+    "consensus_level": "Weak (Divergent)"
+  }
+}

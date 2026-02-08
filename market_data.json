@@ -1,0 +1,41 @@
+{
+  "source": "Web search aggregation (CoinGecko, CoinDesk, CNBC, Yahoo Finance, CoinMarketCap, Alternative.me) - Feb 8, 2026",
+  "fetched_at": "2026-02-08T03:25:00Z",
+  "asset": "Bitcoin",
+  "symbol": "BTC",
+  "price_data": {
+    "price_usd": 69578.00,
+    "change_24h_pct": 1.23,
+    "volume_24h": 48200000000,
+    "market_cap": 1380000000000
+  },
+  "fear_greed_index": {
+    "value": 9,
+    "label": "Extreme Fear"
+  },
+  "price_history_30d": [
+    92800, 92150, 91700, 91200, 90850,
+    90200, 89600, 88900, 88200, 87500,
+    86800, 86100, 85200, 84500, 83600,
+    82800, 81900, 80700, 79800, 78726,
+    78234, 75500, 73000, 72000, 67500,
+    60062, 64478, 71458, 69578, 69400
+  ],
+  "headlines": [
+    "Bitcoin drops 15% briefly breaking below $61,000 as sell-off intensifies",
+    "Bitcoin rebounds back above $70,000 after nearly breaking below $60,000",
+    "Bitcoin price falls under $80,000 for first time since April 2025",
+    "Selloff deepens as liquidations surge and market fear reaches extremes",
+    "Bitcoin briefly breaks below $73,000 to lowest since November 2024",
+    "Crypto Fear and Greed Index hits lowest level since June 2022",
+    "U.S. spot Bitcoin ETFs record significant outflows including $817M in single day",
+    "Bitcoin spirals toward $60,000 headed for worst drawdown since FTX crash",
+    "Over $5.42B in liquidations since January 29 flushing over-leveraged positions",
+    "Bitcoin erases all gains made since Trump took office crypto support",
+    "Bitcoin price prediction BTC to rebound as Fear and Greed Index slips",
+    "Extreme sentiment often coincides with inflection points preceding rebounds",
+    "Analysts expect Bitcoin to set new all-time highs before end of 2026",
+    "Institutional adoption post-halving dynamics fundamentals remain intact",
+    "Bitcoin recovery swift as buyers step in at $60,000 support level"
+  ]
+}
